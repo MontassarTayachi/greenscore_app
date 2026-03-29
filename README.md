@@ -55,7 +55,7 @@ GreenScore encourage les utilisateurs à participer activement au recyclage en o
 
 1. **Cloner le projet**
 ```bash
-git clone <repository-url>
+git clone https://github.com/MontassarTayachi/greenscore_app.git
 cd greenscore_app
 ```
 
